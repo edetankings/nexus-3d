@@ -62,7 +62,7 @@ docs/                   Screenshots and walkthrough
 
 ## Deployment
 
-Push the project to a GitHub repository and import it into Netlify for static hosting. The included `netlify.toml` builds with Node 22 and publishes `dist/`. You can also run `npm ci && npm run build` and upload the contents of `dist/` to any static host. [Netlify’s Vite guide](https://docs.netlify.com/build/frameworks/framework-setup-guides/vite/) · [Vite’s static deployment guide](https://vite.dev/guide/static-deploy.html)
+Push the project(demo) to a GitHub repository and  import it into Netlify for static hosting. The included `netlify.toml` builds with Node 22 and publishes `dist/`. You can also run `npm ci && npm run build` and upload the contents of `dist/` to any static host. [Netlify’s Vite guide](https://docs.netlify.com/build/frameworks/framework-setup-guides/vite/) · [Vite’s static deployment guide](https://vite.dev/guide/static-deploy.html)
 
 ## Gallery
 
